@@ -1,0 +1,20 @@
+# Compiled binaries
+/koma
+/koma.exe
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test and coverage outputs
+*.test
+*.out
+coverage.html
+
+# Local workspace / IDE files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
